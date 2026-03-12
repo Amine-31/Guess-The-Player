@@ -165,6 +165,31 @@ input::placeholder {
   color: rgba(238, 248, 245, 0.8);
 }
 
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(77, 241, 210, 0.08));
+  padding: 0.8rem 1.1rem;
+  color: #f2f9f7;
+  font-weight: 700;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.footer-link:hover {
+  transform: translateY(-1px);
+  border-color: rgba(77, 241, 210, 0.28);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+}
+
 .pitch-lines {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),

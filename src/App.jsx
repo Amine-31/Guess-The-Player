@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { AppFooter } from './components/AppFooter'
 import { LeagueHero } from './components/LeagueHero'
 import { PlayerPanel } from './components/PlayerPanel'
 import { RoundSummary } from './components/RoundSummary'
@@ -218,6 +219,8 @@ function App() {
         ) : (
           <StartScreen names={nameForm} onNameChange={handleNameChange} onStart={handleStartMatch} />
         )}
+
+        <AppFooter />
       </main>
     </div>
   )
